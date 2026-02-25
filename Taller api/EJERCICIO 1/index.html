@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Galería Avanzada</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:,">
+</head>
+<body>
+
+    <h1>Galería de Fotos</h1>
+
+    <input type="text" id="buscador" placeholder="Buscar por título...">
+    <button id="cargarMas">Cargar más</button>
+
+    <div class="galeria" id="galeria"></div>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <span id="cerrar">&times;</span>
+        <img id="imagenGrande">
+        <p id="tituloModal"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
